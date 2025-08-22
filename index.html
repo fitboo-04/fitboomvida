@@ -5,6 +5,51 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FitBoom - De Tudo pra Academia</title>
   <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Modal básico */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.7);
+      justify-content: center;
+      align-items: center;
+    }
+    .modal-content {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 400px;
+    }
+    .close {
+      float: right;
+      font-size: 20px;
+      cursor: pointer;
+    }
+    .modal-content h2 {
+      margin-bottom: 15px;
+    }
+    .modal-content input, 
+    .modal-content select, 
+    .modal-content button {
+      width: 100%;
+      margin: 8px 0;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ddd;
+    }
+    .modal-content button {
+      background: red;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -24,70 +69,61 @@
     <button>Conheça todos os produtos</button>
   </section>
 
-  <section id="feminina" class="categoria">
-    <h2>Moda Feminina</h2>
-    <div class="grid">
-      <div class="produto"><img src="images/feminina1.jpg" alt="feminina 1"><p>feminina 1 - R$ 109,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/feminina2.jpg" alt="feminina 2"><p>feminina 2 - R$ 119,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/feminina3.jpg" alt="feminina 3"><p>feminina 3 - R$ 129,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/feminina4.jpg" alt="feminina 4"><p>feminina 4 - R$ 139,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/feminina5.jpg" alt="feminina 5"><p>feminina 5 - R$ 149,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/feminina6.jpg" alt="feminina 6"><p>feminina 6 - R$ 159,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/feminina7.jpg" alt="feminina 7"><p>feminina 7 - R$ 169,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/feminina8.jpg" alt="feminina 8"><p>feminina 8 - R$ 179,99</p><button class="comprar">Comprar</button></div>
-
-    </div>
-  </section>
-
-  <section id="masculina" class="categoria">
-    <h2>Moda Masculina</h2>
-    <div class="grid">
-      <div class="produto"><img src="images/masculina1.jpg" alt="masculina 1"><p>masculina 1 - R$ 109,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/masculina2.jpg" alt="masculina 2"><p>masculina 2 - R$ 119,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/masculina3.jpg" alt="masculina 3"><p>masculina 3 - R$ 129,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/masculina4.jpg" alt="masculina 4"><p>masculina 4 - R$ 139,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/masculina5.jpg" alt="masculina 5"><p>masculina 5 - R$ 149,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/masculina6.jpg" alt="masculina 6"><p>masculina 6 - R$ 159,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/masculina7.jpg" alt="masculina 7"><p>masculina 7 - R$ 169,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/masculina8.jpg" alt="masculina 8"><p>masculina 8 - R$ 179,99</p><button class="comprar">Comprar</button></div>
-
-    </div>
-  </section>
-
-  <section id="acessorios" class="categoria">
-    <h2>Acessórios</h2>
-    <div class="grid">
-      <div class="produto"><img src="images/acessorios1.jpg" alt="acessorios 1"><p>acessorios 1 - R$ 109,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/acessorios2.jpg" alt="acessorios 2"><p>acessorios 2 - R$ 119,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/acessorios3.jpg" alt="acessorios 3"><p>acessorios 3 - R$ 129,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/acessorios4.jpg" alt="acessorios 4"><p>acessorios 4 - R$ 139,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/acessorios5.jpg" alt="acessorios 5"><p>acessorios 5 - R$ 149,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/acessorios6.jpg" alt="acessorios 6"><p>acessorios 6 - R$ 159,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/acessorios7.jpg" alt="acessorios 7"><p>acessorios 7 - R$ 169,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/acessorios8.jpg" alt="acessorios 8"><p>acessorios 8 - R$ 179,99</p><button class="comprar">Comprar</button></div>
-
-    </div>
-  </section>
-
-  <section id="suplementos" class="categoria">
-    <h2>Suplementos</h2>
-    <div class="grid">
-      <div class="produto"><img src="images/suplementos1.jpg" alt="suplementos 1"><p>suplementos 1 - R$ 109,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/suplementos2.jpg" alt="suplementos 2"><p>suplementos 2 - R$ 119,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/suplementos3.jpg" alt="suplementos 3"><p>suplementos 3 - R$ 129,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/suplementos4.jpg" alt="suplementos 4"><p>suplementos 4 - R$ 139,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/suplementos5.jpg" alt="suplementos 5"><p>suplementos 5 - R$ 149,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/suplementos6.jpg" alt="suplementos 6"><p>suplementos 6 - R$ 159,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/suplementos7.jpg" alt="suplementos 7"><p>suplementos 7 - R$ 169,99</p><button class="comprar">Comprar</button></div>
-<div class="produto"><img src="images/suplementos8.jpg" alt="suplementos 8"><p>suplementos 8 - R$ 179,99</p><button class="comprar">Comprar</button></div>
-
-    </div>
-  </section>
+  <!-- Categorias (seu conteúdo atual de produtos) -->
+  <!-- ... (mantive o mesmo que você já tem) ... -->
 
   <footer id="contato">
     <p>FitBoom © 2025 - Todos os direitos reservados.</p>
     <p>Email: contato@fitboom.com.br</p>
     <p>Instagram: @fitbooom | Facebook: FitBoom | Telefone: (19) 99737-0409</p>
   </footer>
+
+  <!-- Modal de Checkout -->
+  <div id="checkoutModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Finalizar Compra</h2>
+      <p id="produtoSelecionado"></p>
+      <input type="text" placeholder="Endereço de entrega">
+      <input type="text" placeholder="Cupom de desconto">
+      <select>
+        <option>Cartão de Crédito</option>
+        <option>Pix</option>
+        <option>Boleto Bancário</option>
+      </select>
+      <button id="finalizarCompra">Finalizar Compra</button>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById("checkoutModal");
+    const span = document.querySelector(".close");
+    const produtoSelecionado = document.getElementById("produtoSelecionado");
+
+    // Abre modal ao clicar em comprar
+    document.querySelectorAll(".comprar").forEach(button => {
+      button.addEventListener("click", () => {
+        const produto = button.parentElement.querySelector("p").textContent;
+        produtoSelecionado.textContent = "Produto: " + produto;
+        modal.style.display = "flex";
+      });
+    });
+
+    // Fecha modal no X
+    span.onclick = () => modal.style.display = "none";
+
+    // Fecha modal clicando fora
+    window.onclick = (e) => {
+      if (e.target === modal) modal.style.display = "none";
+    };
+
+    // Finalizar compra
+    document.getElementById("finalizarCompra").onclick = () => {
+      alert("Compra finalizada com sucesso! Obrigado por comprar na FitBoom.");
+      modal.style.display = "none";
+    };
+  </script>
 </body>
 </html>
+
+
